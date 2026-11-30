@@ -1,0 +1,7 @@
+venv/
+.git/
+__pycache__/
+*.pyc
+db_backup.sqlite3
+*.pdf
+db.sqlite3
